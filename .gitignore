@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# env — never commit real credentials
+.env.local
+.env*.local
+
+# ChromaDB local data
+chroma-data/
+
+# OS
+.DS_Store
+
+# logs
+*.log
+npm-debug.log*
